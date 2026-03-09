@@ -2,7 +2,7 @@
 
 We make use of the instance generation to produce a number of random instances, the solution enumeration utilities to generate all the stable solutions for each instance, and then test the correctness of the algorithms' results against this set of solutions.
 
-# Abstract Classes
+# Verification
 
 These form the basis for all our testing of bipartite problems. Our testing for SR is separate due to its fundamentally different nature but analogous.
 1) `AbstractVerifier` is a template class, describing the above process in general. It has the abstract methods `run` and `show_results`.
