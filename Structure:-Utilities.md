@@ -3,7 +3,7 @@
 This set of utilities produces valid instances of each problem class for larger-scale experiments. Here, we show the class diagram for SMT and SM but the others are analogous with the exception of SR which currently has no tied parallel SRT.
 
 The basic structure is as follows:
-![SMT/SM Generator Class Diagram](./images/generatorDiagram.png)
+![SMT/SM Generator Class Diagram](https://raw.githubusercontent.com/BenOnTheBoard/algmatch/main/images/generatorDiagram.png)
 
 # Enumerators
 
